@@ -1,15 +1,15 @@
 import type { MetadataRoute } from "next";
+import { siteConfig } from "@/lib/site-config";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "HBS Steel Solutions and Workshop",
+    name: siteConfig.companyName,
     short_name: "HBS Steel",
-    description:
-      "Industrial steel engineering, fabrication, construction, and turnkey project solutions across Saudi Arabia and GCC.",
+    description: siteConfig.description,
     start_url: "/",
     display: "standalone",
-    background_color: "#f7f9fc",
-    theme_color: "#12263a",
+    background_color: "#0A1628",
+    theme_color: "#0A1628",
     icons: [
       {
         src: "/favicon.ico",

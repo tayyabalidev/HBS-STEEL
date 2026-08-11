@@ -87,8 +87,8 @@ const servicePages = [
     icon: Flame,
   },
   {
-    title: "Used Machinery",
-    description: "Professional marketplace division for pre-owned fabrication and workshop equipment.",
+    title: "Heavy Machinery Parts",
+    description: "Replacement parts, custom components, and workshop equipment inquiries.",
     href: "/used-machinery",
     icon: Wrench,
   },

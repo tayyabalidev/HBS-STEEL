@@ -5,29 +5,37 @@ import { installationCapabilities } from "@/content/company-data";
 export const metadata: Metadata = {
   title: "Installation & Erection",
   description:
-    "On-site steel installation and erection services including structural assembly, machinery placement, and maintenance support.",
+    "Professional on-site installation for structural steel, architectural metalwork, sheds, and equipment fit-up across Saudi Arabia.",
 };
 
 const installationGroups = [
   {
-    title: "Erection and Installation",
-    items: installationCapabilities.slice(0, 6),
+    title: "Professional Installation",
+    items: [
+      "On-site delivery and positioning",
+      "Structural steel erection",
+      "Architectural metalwork installation",
+      "Handrail and staircase fit-up",
+      "Doors, windows, and building steel works",
+    ] as const,
   },
   {
-    title: "On-Site Execution",
-    items: installationCapabilities.slice(6),
+    title: "Site Execution Support",
+    items: installationCapabilities,
   },
 ] as const;
 
 export default function InstallationPage() {
   return (
     <CapabilityPage
-      eyebrow="Installation & Erection"
-      title="On-Site Structural and Equipment Installation"
-      description="Installation teams support structural, equipment, and steel building scopes with coordinated site execution."
-      introTitle="Installation Capability"
-      introText="HBS installation services are structured for safety, sequence control, and fit-up reliability in active project environments."
+      eyebrow="Professional Installation"
+      title="On-Site Delivery to Your Specifications"
+      description="From workshop fabrication to site installation — coordinated erection for structural steel, architectural features, industrial sheds, and equipment support."
+      introTitle="Installation Built Around Project Sequencing"
+      introText="Our teams support safe, orderly installation so fabricated components arrive ready and fit correctly in active project environments."
       groups={installationGroups}
+      image="/images/handrail-welding.jpg"
+      imageAlt="Welder installing a curved metal handrail on site"
     />
   );
 }

@@ -6,29 +6,29 @@ import { Container } from "@/components/ui/container";
 import { PremiumButton } from "@/components/ui/premium-button";
 import { SectionReveal } from "@/components/home/section-reveal";
 import { fadeUp, staggerContainer } from "@/lib/motion";
-import { industriesServed } from "@/content/company-data";
+import { clientIndustries } from "@/content/client-profile";
 
 export function IndustriesPageContent() {
   return (
     <div className="w-full bg-navy-900">
       <PageHero
         eyebrow="Industries"
-        title="Sector-Focused Steel Execution Capability"
-        description="HBS supports diverse industrial sectors where reliability, coordination, and technical execution are critical."
+        title="Built for Architects, Contractors & Commercial Clients"
+        description="Precision laser cutting, fabrication, and metalwork for projects that demand craftsmanship, schedule reliability, and clean finishing."
       />
 
       <section className="border-t border-white/8 py-16 sm:py-20 md:py-24">
         <Container>
           <SectionReveal>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-500">
-              Industries Served
+              Who We Support
             </p>
             <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-white sm:text-4xl md:text-[2.5rem]">
-              Built for Demanding Project Environments
+              Sector Coverage Across Saudi Arabia
             </h2>
             <p className="mt-4 max-w-2xl text-sm font-light leading-[1.6] text-white/80 sm:text-base">
-              Our capability model aligns with sectors that require schedule certainty, quality
-              consistency, and integrated steel delivery.
+              From design studios and fit-out teams to industrial operators, we align workshop
+              capability with real project requirements — custom pieces through large installations.
             </p>
           </SectionReveal>
 
@@ -39,7 +39,7 @@ export function IndustriesPageContent() {
             viewport={{ once: true, amount: 0.1 }}
             className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
           >
-            {industriesServed.map((industry) => (
+            {clientIndustries.map((industry) => (
               <motion.article
                 key={industry}
                 variants={fadeUp}
@@ -58,9 +58,9 @@ export function IndustriesPageContent() {
           <SectionReveal>
             <div className="mx-auto flex max-w-4xl flex-col items-center justify-between gap-6 rounded-2xl border border-white/22 bg-white/10 px-6 py-8 text-center backdrop-blur-md sm:flex-row sm:text-left">
               <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-accent-500">Industry Project Support</p>
+                <p className="text-xs uppercase tracking-[0.2em] text-accent-500">Project Fit</p>
                 <p className="mt-2 text-xl font-semibold text-white">
-                  Request capability alignment for your sector.
+                  Tell us your sector and scope — we&apos;ll recommend the right capability mix.
                 </p>
               </div>
               <PremiumButton href="/contact">Contact Our Team</PremiumButton>

@@ -4,38 +4,35 @@ import { CapabilityPage } from "@/components/sections/capability-page";
 export const metadata: Metadata = {
   title: "PEB Buildings",
   description:
-    "Pre-engineered steel building capabilities including design-aligned components, erection readiness, and industrial use cases.",
+    "Industrial steel sheds, warehouses, workshops, and pre-engineered building structures engineered for Saudi Arabia's climate.",
 };
 
 const pebGroups = [
   {
-    title: "PEB Building Types",
+    title: "Built to Last",
     items: [
-      "PEB Buildings",
-      "Industrial Steel Sheds",
-      "Factory Buildings",
-      "Warehouses",
-      "Workshops",
+      "Warehouses — large-scale storage solutions",
+      "Workshops — protected work environments",
+      "Facilities — custom industrial spaces",
+      "Factory buildings and PEB systems",
     ] as const,
   },
   {
     title: "Building Systems",
     items: [
-      "Roof Structures",
-      "Roofing Systems",
-      "Wall Cladding",
-      "Steel Canopies",
-      "Expansion Structures",
+      "Roof structures and roofing systems",
+      "Wall cladding",
+      "Steel canopies",
+      "Expansion structures",
     ] as const,
   },
   {
     title: "Functional Additions",
     items: [
-      "Mezzanine Floors",
-      "Steel Platforms",
-      "Walkways",
-      "Staircases",
-      "Guard Rails",
+      "Mezzanine floors",
+      "Steel platforms",
+      "Walkways and staircases",
+      "Guard rails and access systems",
     ] as const,
   },
 ] as const;
@@ -43,12 +40,14 @@ const pebGroups = [
 export default function PebBuildingsPage() {
   return (
     <CapabilityPage
-      eyebrow="PEB Buildings"
-      title="Pre-Engineered Building Solutions"
-      description="PEB delivery is structured for industrial performance, build efficiency, and long-term operational reliability."
-      introTitle="PEB Scope"
-      introText="HBS supports steel building programs with systemized components, envelope solutions, and site-ready integration."
+      eyebrow="Industrial Shed Structures"
+      title="PEB & Industrial Buildings Built to Last"
+      description="Robust industrial sheds and pre-engineered buildings that protect equipment, inventory, and operations — engineered for Saudi Arabia's demanding climate conditions."
+      introTitle="Warehouses, Workshops & Custom Facilities"
+      introText="From large-scale storage to protected workshop environments, we deliver steel building systems with structural integrity and practical day-to-day usability."
       groups={pebGroups}
+      image="/images/industrial-shed.jpg"
+      imageAlt="Interior of a large industrial steel shed with truss roof"
     />
   );
 }

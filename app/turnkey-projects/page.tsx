@@ -4,7 +4,7 @@ import { TurnkeyPageContent } from "@/components/turnkey/turnkey-page-content";
 export const metadata: Metadata = {
   title: "Turnkey Projects",
   description:
-    "End-to-end turnkey steel project execution from consultation and engineering through fabrication, erection, and final handover.",
+    "From design consultation to expert fabrication and professional installation — complete steel and metalwork project delivery.",
 };
 
 export default function TurnkeyProjectsPage() {

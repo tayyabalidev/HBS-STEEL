@@ -78,6 +78,37 @@ export const clientWorkHighlights = [
   },
 ] as const;
 
+/** Audience-aligned sectors from client workshop positioning (not invented certifications). */
+export const clientIndustries = [
+  "Architects & Design Studios",
+  "General Contractors",
+  "Commercial Fit-Out",
+  "Residential Developments",
+  "Industrial Facilities",
+  "Warehouses & Logistics",
+  "Workshops & Factories",
+  "Retail & Hospitality",
+  "Infrastructure Projects",
+  "Government & Public Buildings",
+  "Manufacturing Plants",
+  "Heavy Equipment Operators",
+] as const;
+
+export const clientDeliverySteps = [
+  {
+    title: "Design Consultation",
+    detail: "We work with your plans or help create custom designs tailored to your project.",
+  },
+  {
+    title: "Expert Fabrication",
+    detail: "Precision cutting, welding, and finishing in our workshop with quality control.",
+  },
+  {
+    title: "Professional Installation",
+    detail: "On-site delivery and installation to your specifications with coordinated execution.",
+  },
+] as const;
+
 export const clientGallery = [
   {
     title: "I-Beams & H-Beams",

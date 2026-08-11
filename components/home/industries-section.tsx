@@ -5,9 +5,7 @@ import { Container } from "@/components/ui/container";
 import { PremiumButton } from "@/components/ui/premium-button";
 import { SectionReveal } from "@/components/home/section-reveal";
 import { fadeUp, staggerContainer } from "@/lib/motion";
-import { industriesServed } from "@/content/company-data";
-
-const featured = industriesServed.slice(0, 12);
+import { clientIndustries } from "@/content/client-profile";
 
 export function IndustriesSection() {
   return (
@@ -15,14 +13,14 @@ export function IndustriesSection() {
       <Container>
         <SectionReveal>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-500">
-            Industries Served
+            Who We Serve
           </p>
           <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-white sm:text-4xl md:text-[2.5rem]">
-            Engineered for Demanding Sectors
+            Architects, Contractors & Commercial Clients
           </h2>
           <p className="mt-4 max-w-2xl text-sm font-light leading-[1.6] text-white/80 sm:text-base">
-            Capability model designed for industrial operators, contractors, and infrastructure
-            stakeholders requiring controlled, professional steel execution.
+            Workshop capability aligned to design-led and construction-led projects that need
+            precision cutting, fabrication quality, and dependable installation.
           </p>
         </SectionReveal>
 
@@ -33,11 +31,11 @@ export function IndustriesSection() {
           viewport={{ once: true, amount: 0.15 }}
           className="mt-8 flex flex-wrap gap-2 sm:mt-10 sm:gap-3"
         >
-          {featured.map((industry) => (
+          {clientIndustries.map((industry) => (
             <motion.span
               key={industry}
               variants={fadeUp}
-              className="rounded-full border border-white/18 bg-white/[0.06] px-3 py-1.5 text-xs text-white/85 backdrop-blur-sm transition-colors duration-300 hover:border-accent-500/50 hover:text-white sm:px-4 sm:py-2 sm:text-sm"
+              className="rounded-md border border-white/18 bg-white/[0.06] px-3 py-1.5 text-xs text-white/85 backdrop-blur-sm transition-colors duration-300 hover:border-accent-500/50 hover:text-white sm:px-4 sm:py-2 sm:text-sm"
             >
               {industry}
             </motion.span>

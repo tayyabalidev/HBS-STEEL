@@ -4,7 +4,7 @@ import { QualityHsePageContent } from "@/components/quality/quality-hse-page-con
 export const metadata: Metadata = {
   title: "Quality & HSE",
   description:
-    "Quality, health, safety, and environment framework for HBS Steel Solutions with process-focused execution and inspection discipline.",
+    "Quality craftsmanship, inspection discipline, and safe workshop and site practices from HBS Steel Solutions.",
 };
 
 export default function QualityHsePage() {

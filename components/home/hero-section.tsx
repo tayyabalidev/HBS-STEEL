@@ -9,9 +9,9 @@ import { siteConfig } from "@/lib/site-config";
 import { fadeUp, staggerContainer } from "@/lib/motion";
 import {
   corePositioning,
-  industriesServed,
   turnkeyWorkflow,
 } from "@/content/company-data";
+import { clientIndustries } from "@/content/client-profile";
 
 type Metric =
   | {
@@ -40,13 +40,13 @@ const metrics: Metric[] = [
   },
   {
     type: "number",
-    value: industriesServed.length,
-    label: "Industries Supported",
+    value: clientIndustries.length,
+    label: "Client Sectors Served",
   },
   {
     type: "text",
-    value: "KSA + GCC",
-    label: "Regional Coverage",
+    value: "KSA",
+    label: "Primary Market Coverage",
   },
 ];
 

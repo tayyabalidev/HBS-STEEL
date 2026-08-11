@@ -4,7 +4,7 @@ import { IndustriesPageContent } from "@/components/industries/industries-page-c
 export const metadata: Metadata = {
   title: "Industries",
   description:
-    "Industry coverage across oil and gas, petrochemical, construction, infrastructure, manufacturing, logistics, and public-sector projects.",
+    "HBS supports architects, contractors, commercial fit-out, industrial facilities, warehouses, and public projects across Saudi Arabia.",
 };
 
 export default function IndustriesPage() {

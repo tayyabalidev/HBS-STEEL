@@ -39,26 +39,42 @@ export const metadata: Metadata = {
     siteName: siteConfig.shortName,
     type: "website",
     locale: "en_US",
+    images: [
+      {
+        url: "/images/hero-workshop.jpg",
+        width: 1200,
+        height: 630,
+        alt: "HBS Steel Solutions workshop laser cutting",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.companyName,
     description: siteConfig.description,
+    images: ["/images/hero-workshop.jpg"],
   },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   const organizationJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "LocalBusiness"],
     name: siteConfig.companyName,
+    alternateName: "Hani Black Smith Workshop",
     url: siteUrl,
     email: siteConfig.email,
     telephone: siteConfig.phone,
+    image: `${siteUrl}/images/hero-workshop.jpg`,
+    description: siteConfig.description,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Al Qozain",
-      addressCountry: "Saudi Arabia",
+      addressCountry: "SA",
+    },
+    areaServed: {
+      "@type": "Country",
+      name: "Saudi Arabia",
     },
   };
 

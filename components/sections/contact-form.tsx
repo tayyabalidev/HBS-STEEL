@@ -5,7 +5,8 @@ export function ContactForm() {
     <form className="grid gap-5 rounded-2xl border border-white/15 bg-white/5 p-6 text-white shadow-[0_8px_32px_rgba(0,0,0,0.3)] backdrop-blur-md">
       <h3 className="text-lg font-semibold text-white">Request a Quote</h3>
       <p className="text-sm text-white/75">
-        Share your requirement and our team will contact you with technical guidance and a quotation.
+        Share your drawings or requirements and our team will respond with guidance and a detailed
+        quotation.
       </p>
 
       <label className="grid gap-1.5 text-sm text-white/80">
@@ -23,7 +24,7 @@ export function ContactForm() {
         <input
           type="text"
           name="company"
-          placeholder="Company name"
+          placeholder="Company or project name"
           className="rounded-md border border-white/20 bg-navy-900/70 px-3 py-2.5 text-sm text-white outline-none ring-accent-500 transition-colors focus:border-accent-500 focus:ring-2"
         />
       </label>
@@ -54,7 +55,7 @@ export function ContactForm() {
         <input
           type="text"
           name="service"
-          placeholder="Laser cutting, fabrication, installation..."
+          placeholder="Laser cutting, fabrication, powder coating, installation..."
           className="rounded-md border border-white/20 bg-navy-900/70 px-3 py-2.5 text-sm text-white outline-none ring-accent-500 transition-colors focus:border-accent-500 focus:ring-2"
         />
       </label>
@@ -64,7 +65,7 @@ export function ContactForm() {
         <textarea
           name="message"
           rows={5}
-          placeholder="Share material specs, quantities, timelines, and site details."
+          placeholder="Share material specs, quantities, drawings notes, timelines, and site details."
           className="rounded-md border border-white/20 bg-navy-900/70 px-3 py-2.5 text-sm text-white outline-none ring-accent-500 transition-colors focus:border-accent-500 focus:ring-2"
         />
       </label>

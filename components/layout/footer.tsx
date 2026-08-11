@@ -8,7 +8,7 @@ export function Footer() {
         <div className="space-y-3">
           <p className="text-sm font-semibold tracking-[0.02em]">{siteConfig.companyName}</p>
           <p className="text-sm text-white/75">{siteConfig.location}</p>
-          <p className="text-sm text-white/75">Engineering Excellence for KSA and GCC industrial projects.</p>
+          <p className="text-sm text-white/75">{siteConfig.description}</p>
         </div>
 
         <div className="space-y-3 text-sm text-white/80">

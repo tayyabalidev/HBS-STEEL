@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { UsedMachineryPageContent } from "@/components/used-machinery/used-machinery-page-content";
 
 export const metadata: Metadata = {
-  title: "Used Machinery",
+  title: "Heavy Machinery Parts",
   description:
-    "Professional used machinery division for industrial fabrication equipment, laser systems, presses, and workshop machines.",
+    "Heavy machinery replacement parts, custom fabricated components, and workshop equipment inquiries from HBS Steel Solutions.",
 };
 
 export default function UsedMachineryPage() {
