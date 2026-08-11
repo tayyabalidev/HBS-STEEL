@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f7f9fc;
-  --surface: #ffffff;
-  --foreground: #111827;
-  --steel-900: #1b2430;
-  --steel-700: #344054;
-  --steel-500: #6b7280;
-  --steel-300: #d0d5dd;
-  --navy-900: #0d1b2a;
-  --navy-800: #12263a;
-  --accent-500: #ea6b1f;
-  --accent-400: #f28b45;
+  --background: #0a1628;
+  --surface: #112038;
+  --foreground: #ffffff;
+  --steel-900: #f3f5f9;
+  --steel-700: #d2d7e1;
+  --steel-500: #a8b0c0;
+  --steel-300: #5d6d83;
+  --navy-900: #0a1628;
+  --navy-800: #152743;
+  --accent-500: #ff6b35;
+  --accent-400: #ff8a5f;
 }
 
 @theme inline {
@@ -26,8 +26,8 @@
   --color-navy-800: var(--navy-800);
   --color-accent-500: var(--accent-500);
   --color-accent-400: var(--accent-400);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-poppins);
 }
 
 * {
@@ -44,10 +44,31 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+  line-height: 1.6;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
