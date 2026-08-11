@@ -7,13 +7,7 @@ import { GlassCard } from "@/components/ui/glass-card";
 import { PremiumButton } from "@/components/ui/premium-button";
 import { SectionReveal } from "@/components/home/section-reveal";
 import { fadeUp, staggerContainer } from "@/lib/motion";
-
-const reasons = [
-  "Integrated ownership from steel supply through fabrication and installation",
-  "Engineering-aligned planning for schedule-sensitive industrial delivery",
-  "Process discipline across cutting, forming, welding, and site execution",
-  "Quality and HSE focus embedded into project workflow",
-] as const;
+import { clientWhyChoose } from "@/content/client-profile";
 
 export function WhyHbsSection() {
   return (
@@ -23,11 +17,11 @@ export function WhyHbsSection() {
           <SectionReveal>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-500">Why HBS</p>
             <h2 className="mt-4 text-3xl font-semibold text-white sm:text-4xl md:text-[2.5rem]">
-              Built for Industrial Reliability
+              Why Choose Hani Black Smith Workshop?
             </h2>
             <p className="mt-4 max-w-xl text-base font-light leading-[1.6] text-white/80">
-              Clients engage HBS for coordinated execution, technical clarity, and dependable
-              delivery across complex steel scopes in Saudi Arabia and the GCC.
+              Clients engage HBS for expert craftsmanship, reliable schedules, premium materials, and
+              personalized service across steel and metalwork projects in Saudi Arabia.
             </p>
             <div className="mt-8">
               <PremiumButton href="/about" variant="secondary">
@@ -45,18 +39,18 @@ export function WhyHbsSection() {
                 viewport={{ once: true, amount: 0.2 }}
                 className="space-y-4"
               >
-                {reasons.map((item, index) => (
+                {clientWhyChoose.map((item, index) => (
                   <motion.li
-                    key={item}
+                    key={item.title}
                     variants={fadeUp}
                     className="flex items-start gap-3 border-b border-white/10 pb-4 last:border-b-0 last:pb-0"
                   >
                     <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-500" />
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent-500">
-                        {String(index + 1).padStart(2, "0")}
+                        {String(index + 1).padStart(2, "0")} · {item.title}
                       </p>
-                      <p className="mt-1 text-sm leading-[1.6] text-white/88">{item}</p>
+                      <p className="mt-1 text-sm leading-[1.6] text-white/88">{item.detail}</p>
                     </div>
                   </motion.li>
                 ))}

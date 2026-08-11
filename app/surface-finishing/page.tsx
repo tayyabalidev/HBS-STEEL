@@ -5,29 +5,37 @@ import { surfaceFinishing } from "@/content/company-data";
 export const metadata: Metadata = {
   title: "Surface Finishing",
   description:
-    "Surface finishing services including powder coating, preparation, polishing, industrial painting, and corrosion protection.",
+    "Professional powder coating and surface finishing with superior corrosion, UV, and weather protection.",
 };
 
 const finishingGroups = [
   {
-    title: "Surface Preparation",
-    items: surfaceFinishing.slice(0, 4),
+    title: "Durable Protection",
+    items: [
+      "Wide range of colors and finishes",
+      "Environmentally friendly process",
+      "Superior corrosion resistance",
+      "UV and weather protection",
+      "Smooth, professional appearance",
+    ] as const,
   },
   {
-    title: "Coating and Protection",
-    items: surfaceFinishing.slice(4),
+    title: "Finishing Services",
+    items: surfaceFinishing,
   },
 ] as const;
 
 export default function SurfaceFinishingPage() {
   return (
     <CapabilityPage
-      eyebrow="Surface Finishing"
-      title="Industrial Surface Treatment and Protection"
-      description="Finishing processes are designed to improve durability, appearance, and long-term performance of steel components."
-      introTitle="Finishing Capability"
-      introText="From preparation to final protective layers, finishing workflows align with quality consistency and project requirements."
+      eyebrow="Powder Coating Services"
+      title="Professional Powder Coating & Surface Finishing"
+      description="Advanced powder coating technology provides superior finish quality and long-lasting protection against corrosion, UV damage, and extreme weather conditions."
+      introTitle="Finish Quality That Lasts"
+      introText="From surface preparation to final protective coating, our finishing workflows deliver durability and a professional appearance for architectural and industrial steelwork."
       groups={finishingGroups}
+      image="/images/powder-coating.jpg"
+      imageAlt="Industrial powder coating line finishing metal components"
     />
   );
 }

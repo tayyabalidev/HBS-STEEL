@@ -22,12 +22,14 @@ const structuralGroups = [
 export default function StructuralSteelPage() {
   return (
     <CapabilityPage
-      eyebrow="Structural Steel"
-      title="Structural Steel Engineering and Fabrication"
-      description="End-to-end structural steel capability from material readiness to fabricated assemblies for industrial and infrastructure use."
-      introTitle="Structural Scope"
-      introText="Structural service streams support frame systems, platforms, support steel, and project-integrated installation readiness."
+      eyebrow="I-Beams & H-Beams"
+      title="Structural Excellence in Beams & Frames"
+      description="High-quality I-beams and H-beams fabricated to exact specifications for construction and industrial applications — essential components for major structural projects."
+      introTitle="Custom Lengths, Multiple Sizes, Quality Steel"
+      introText="Structural steel systems support frame assemblies, platforms, and project-integrated installation with high-grade materials and precise measurements."
       groups={structuralGroups}
+      image="/images/i-beams-stock.jpg"
+      imageAlt="Stacked industrial steel I-beams in warehouse storage"
     />
   );
 }

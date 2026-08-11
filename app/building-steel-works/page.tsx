@@ -5,21 +5,31 @@ import { buildingSteelWorks } from "@/content/company-data";
 export const metadata: Metadata = {
   title: "Building Steel Works",
   description:
-    "Building steel works for doors, windows, gates, railings, barriers, and architectural steel elements.",
+    "Laser-cut doors and windows, railings, gates, and architectural metalwork for commercial and residential spaces.",
 };
 
 const buildingWorksGroups = [
   {
-    title: "Doors, Windows, and Access Systems",
-    items: buildingSteelWorks.slice(0, 7),
+    title: "Decorative Doors & Windows",
+    items: [
+      "Intricate laser-cut door designs",
+      "Custom metal window frames",
+      "Security with architectural aesthetics",
+      "Commercial and residential applications",
+    ] as const,
   },
   {
-    title: "Safety and Perimeter Systems",
-    items: buildingSteelWorks.slice(7, 10),
+    title: "Architectural Metalwork",
+    items: [
+      "Design consultation",
+      "Expert fabrication",
+      "Professional installation",
+      "Curved handrails and stair features",
+    ] as const,
   },
   {
-    title: "Architectural and Finishing Elements",
-    items: buildingSteelWorks.slice(10),
+    title: "Building Components",
+    items: buildingSteelWorks,
   },
 ] as const;
 
@@ -27,11 +37,13 @@ export default function BuildingSteelWorksPage() {
   return (
     <CapabilityPage
       eyebrow="Building Steel Works"
-      title="Architectural and Functional Steel Building Works"
-      description="This division combines structural utility with architectural detailing for commercial and industrial environments."
-      introTitle="Building Works Scope"
-      introText="HBS delivers steel building components spanning access, protection, and decorative architectural features."
+      title="Doors, Windows & Architectural Metalwork"
+      description="Decorative laser-cut doors, custom window frames, railings, and architectural metalwork that combine security, durability, and refined design."
+      introTitle="Transforming Spaces with Metal"
+      introText="We craft custom architectural metalwork from grand entrance features to intricate interior details — with design consultation, workshop fabrication, and on-site installation."
       groups={buildingWorksGroups}
+      image="/images/laser-cut-doors.jpg"
+      imageAlt="Decorative laser-cut metal double doors with geometric pattern"
     />
   );
 }

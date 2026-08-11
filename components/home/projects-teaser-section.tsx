@@ -1,61 +1,67 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { FolderKanban } from "lucide-react";
 import { motion } from "framer-motion";
 import { Container } from "@/components/ui/container";
-import { GlassCard } from "@/components/ui/glass-card";
 import { PremiumButton } from "@/components/ui/premium-button";
 import { SectionReveal } from "@/components/home/section-reveal";
 import { fadeUp, staggerContainer } from "@/lib/motion";
+import { clientGallery } from "@/content/client-profile";
 
 export function ProjectsTeaserSection() {
   return (
-    <section id="projects" className="border-t border-white/8 bg-navy-900 py-20 md:py-24">
+    <section id="projects" className="border-t border-white/8 bg-navy-900 py-16 sm:py-20 md:py-24">
       <Container>
+        <SectionReveal>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-500">
+            Our Work Speaks for Itself
+          </p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-white sm:text-4xl md:text-[2.5rem]">
+            From Custom Pieces to Industrial Installations
+          </h2>
+          <p className="mt-4 max-w-2xl text-base font-light leading-[1.6] text-white/80">
+            Every project receives the same attention to detail and commitment to excellence —
+            across fabrication, structural steel, architectural metalwork, and site installation.
+          </p>
+        </SectionReveal>
+
         <motion.div
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.25 }}
-          className="grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr]"
+          viewport={{ once: true, amount: 0.1 }}
+          className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"
         >
-          <SectionReveal>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-500">
-              Projects / Portfolio
-            </p>
-            <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-white sm:text-4xl md:text-[2.5rem]">
-              Verified Project Showcase
-            </h2>
-            <p className="mt-4 max-w-2xl text-base font-light leading-[1.6] text-white/80">
-              Our portfolio page is structured for approved project entries only. No unverified
-              claims are published — ready for client, location, scope, and delivery data.
-            </p>
-            <div className="mt-8">
-              <PremiumButton href="/projects" variant="secondary">
-                View Portfolio Structure
-              </PremiumButton>
-            </div>
-          </SectionReveal>
-
-          <motion.div variants={fadeUp}>
-            <GlassCard className="border-white/20 bg-white/[0.07]">
-              <FolderKanban className="h-8 w-8 text-accent-500" />
-              <h3 className="mt-4 text-xl font-semibold text-white">What we publish</h3>
-              <ul className="mt-4 space-y-2.5 text-sm leading-[1.6] text-white/80">
-                <li>• Project name and client (when approved)</li>
-                <li>• Location and year of delivery</li>
-                <li>• Scope across supply, fabrication, or turnkey</li>
-              </ul>
+          {clientGallery.map((item) => (
+            <motion.div key={item.title} variants={fadeUp}>
               <Link
-                href="/contact"
-                className="mt-5 inline-flex text-sm font-semibold text-accent-500 transition-colors hover:text-accent-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-500 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-900"
+                href="/projects"
+                className="group relative block overflow-hidden rounded-2xl border border-white/15"
               >
-                Submit verified project data
+                <div className="relative h-52 sm:h-56">
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/25 to-transparent" />
+                  <p className="absolute bottom-4 left-4 right-4 text-sm font-semibold text-white">
+                    {item.title}
+                  </p>
+                </div>
               </Link>
-            </GlassCard>
-          </motion.div>
+            </motion.div>
+          ))}
         </motion.div>
+
+        <SectionReveal className="mt-10">
+          <PremiumButton href="/projects" variant="secondary">
+            View Portfolio
+          </PremiumButton>
+        </SectionReveal>
       </Container>
     </section>
   );

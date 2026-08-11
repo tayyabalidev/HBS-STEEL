@@ -231,7 +231,7 @@ export function AccountSettingsForm() {
 export function AccountSettingsPageView() {
   return (
     <div className="relative min-h-[calc(100vh-4.5rem)] overflow-hidden bg-navy-900">
-      <div className="absolute inset-0 bg-[url('/images/hero-industrial.png')] bg-cover bg-center opacity-25" />
+      <div className="absolute inset-0 bg-[url('/images/hero-workshop.jpg')] bg-cover bg-center opacity-25" />
       <div className="absolute inset-0 bg-[linear-gradient(160deg,rgba(10,22,40,0.96)_0%,rgba(10,22,40,0.9)_100%)]" />
 
       <Container className="relative z-10 py-14 sm:py-16 md:py-20">

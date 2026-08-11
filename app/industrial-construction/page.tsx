@@ -30,12 +30,14 @@ const constructionGroups = [
 export default function IndustrialConstructionPage() {
   return (
     <CapabilityPage
-      eyebrow="Industrial Construction"
-      title="Steel Construction for Industrial Facilities"
-      description="HBS executes steel-intensive construction scopes from support structures to fully integrated industrial facility components."
-      introTitle="Construction Capability"
-      introText="This division covers structural frameworks, industrial utility structures, building systems, and execution-ready site integration."
+      eyebrow="Industrial Shed Structures"
+      title="Industrial Sheds Built to Last"
+      description="Our industrial sheds provide robust protection for equipment, inventory, and operations — engineered for Saudi Arabia's demanding climate conditions."
+      introTitle="Warehouses, Workshops & Custom Facilities"
+      introText="Large-scale storage solutions, protected work environments, and custom industrial spaces delivered with structural steel systems built for long-term performance."
       groups={constructionGroups}
+      image="/images/industrial-shed.jpg"
+      imageAlt="Interior of a large industrial steel shed with truss structure"
     />
   );
 }

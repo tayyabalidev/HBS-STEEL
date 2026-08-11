@@ -2,7 +2,7 @@ export const siteConfig = {
   companyName: "HBS Steel Solutions and Workshop",
   shortName: "HBS Steel Solutions",
   description:
-    "Complete industrial steel engineering, fabrication, manufacturing, installation, and turnkey project solutions across Saudi Arabia and the GCC.",
+    "Premium laser cutting, metalwork fabrication, and heavy machinery parts — delivering precision craftsmanship for architects, contractors, and commercial clients across Saudi Arabia.",
   phone: "+966 50 442 9763",
   email: "haniblacksmithworkshop@gmail.com",
   location: "Al Qozain, Kingdom of Saudi Arabia",

@@ -14,10 +14,10 @@ import { siteConfig } from "@/lib/site-config";
 const values = ["Precision", "Strength", "Quality", "Reliability", "Technology", "Professionalism"];
 
 const whyHbs = [
-  "Integrated supply-to-installation model",
-  "Capability for industrial fabrication and construction workloads",
-  "Structured process controls and quality-first execution",
-  "Client-focused communication and reliable delivery planning",
+  "Expert craftsmanship with decades of metalworking experience",
+  "Fast turnaround without compromising quality",
+  "Premium materials and cutting-edge workshop equipment",
+  "Personalized service from concept to completion",
 ];
 
 export function AboutPageContent() {
@@ -26,7 +26,7 @@ export function AboutPageContent() {
       <PageHero
         eyebrow="About HBS"
         title="Engineering Excellence in Steel Solutions"
-        description="HBS Steel Solutions and Workshop delivers integrated steel engineering, fabrication, construction, and installation capability for industrial and infrastructure clients across Saudi Arabia and the GCC."
+        description="Premium laser cutting, metalwork fabrication, and heavy machinery parts — delivering precision craftsmanship for architects, contractors, and commercial clients across Saudi Arabia."
       />
 
       <section className="border-t border-white/8 py-16 sm:py-20 md:py-24">
@@ -212,7 +212,7 @@ export function AboutPageContent() {
         </Container>
       </section>
 
-      <section className="relative overflow-hidden border-t border-white/10 bg-[url('/images/hero-industrial.png')] bg-cover bg-center py-16 sm:py-20 md:py-24">
+      <section className="relative overflow-hidden border-t border-white/10 bg-[url('/images/hero-workshop.jpg')] bg-cover bg-center py-16 sm:py-20 md:py-24">
         <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(10,22,40,0.94)_0%,rgba(10,22,40,0.78)_100%)]" />
         <Container className="relative z-10">
           <SectionReveal>

@@ -12,7 +12,7 @@ type PageHeroProps = {
 
 export function PageHero({ eyebrow, title, description }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden border-b border-white/10 bg-[url('/images/hero-industrial.png')] bg-cover bg-center">
+    <section className="relative overflow-hidden border-b border-white/10 bg-[url('/images/hero-workshop.jpg')] bg-cover bg-center">
       <div className="absolute inset-0 bg-[linear-gradient(115deg,rgba(10,22,40,0.94)_0%,rgba(10,22,40,0.82)_55%,rgba(10,22,40,0.9)_100%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(255,107,53,0.16)_0%,transparent_42%)]" />
       <Container className="relative z-10 py-16 sm:py-20 md:py-28">

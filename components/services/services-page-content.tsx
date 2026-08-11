@@ -118,7 +118,7 @@ export function ServicesPageContent() {
       <PageHero
         eyebrow="Services"
         title="Integrated Steel Capability Portfolio"
-        description="HBS Steel Solutions and Workshop provides engineering-driven steel services for industrial, infrastructure, and construction demands in Saudi Arabia and the GCC."
+        description="Premium laser cutting, metalwork fabrication, industrial structures, architectural steelwork, and finishing — precision craftsmanship for architects, contractors, and commercial clients across Saudi Arabia."
       />
 
       <section className="border-t border-white/8 py-16 sm:py-20 md:py-24">
@@ -163,7 +163,7 @@ export function ServicesPageContent() {
         </Container>
       </section>
 
-      <section className="relative overflow-hidden border-t border-white/10 bg-[url('/images/hero-industrial.png')] bg-cover bg-center py-16 sm:py-20">
+      <section className="relative overflow-hidden border-t border-white/10 bg-[url('/images/hero-workshop.jpg')] bg-cover bg-center py-16 sm:py-20">
         <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(10,22,40,0.94)_0%,rgba(10,22,40,0.78)_100%)]" />
         <Container className="relative z-10">
           <SectionReveal>

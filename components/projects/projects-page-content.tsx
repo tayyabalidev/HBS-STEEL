@@ -1,43 +1,37 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { PageHero } from "@/components/ui/page-hero";
 import { Container } from "@/components/ui/container";
-import { GlassCard } from "@/components/ui/glass-card";
 import { PremiumButton } from "@/components/ui/premium-button";
 import { SectionReveal } from "@/components/home/section-reveal";
 import { fadeUp, staggerContainer } from "@/lib/motion";
+import { clientGallery, clientWorkHighlights } from "@/content/client-profile";
 
-const placeholderProjects = [1, 2, 3, 4, 5, 6];
-
-const fields = [
-  { label: "Client", value: "To be provided" },
-  { label: "Location", value: "To be provided" },
-  { label: "Scope", value: "To be provided" },
-  { label: "Year", value: "To be provided" },
-] as const;
+const showcase = [...clientWorkHighlights.slice(0, 3), ...clientGallery].slice(0, 9);
 
 export function ProjectsPageContent() {
   return (
     <div className="w-full bg-navy-900">
       <PageHero
-        eyebrow="Projects / Portfolio"
-        title="Project Portfolio Framework"
-        description="This portfolio is intentionally structured for verified project data only. No unconfirmed project claims are published."
+        eyebrow="Our Work Speaks for Itself"
+        title="Project & Capability Showcase"
+        description="From small custom pieces to large-scale industrial installations, we deliver exceptional results with the same attention to detail on every project."
       />
 
       <section className="border-t border-white/8 py-16 sm:py-20 md:py-24">
         <Container>
           <SectionReveal>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent-500">
-              Portfolio Structure
+              Workshop Gallery
             </p>
             <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-white sm:text-4xl md:text-[2.5rem]">
-              Prepared for Approved Project Entries
+              Real Work from Our Fabrication Capability
             </h2>
             <p className="mt-4 max-w-2xl text-sm font-light leading-[1.6] text-white/80 sm:text-base">
-              Each project card uses a standard information model to ensure consistent technical and
-              commercial presentation.
+              Visual proof of laser cutting, fabrication, structural steel, architectural metalwork,
+              and finishing capability. Named client project entries can be added when approved.
             </p>
           </SectionReveal>
 
@@ -45,40 +39,46 @@ export function ProjectsPageContent() {
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, amount: 0.1 }}
-            className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3"
+            viewport={{ once: true, amount: 0.08 }}
+            className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-3"
           >
-            {placeholderProjects.map((item) => (
-              <motion.div key={item} variants={fadeUp}>
-                <GlassCard className="h-full border-white/20 transition-all duration-300 hover:-translate-y-1 hover:border-accent-500/55">
-                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent-500">
-                    Project {String(item).padStart(2, "0")}
-                  </p>
-                  <h3 className="mt-3 text-lg font-semibold text-white">PROJECT NAME</h3>
-                  <div className="mt-4 space-y-3">
-                    {fields.map((field) => (
-                      <div key={field.label}>
-                        <p className="text-[11px] uppercase tracking-[0.14em] text-white/50">{field.label}</p>
-                        <p className="mt-1 text-sm text-white/80">{field.value}</p>
-                      </div>
-                    ))}
+            {showcase.map((item) => (
+              <motion.article
+                key={item.title + ("image" in item ? item.image : "")}
+                variants={fadeUp}
+                className="overflow-hidden rounded-2xl border border-white/15 bg-white/[0.05]"
+              >
+                <div className="relative h-56">
+                  <Image
+                    src={item.image}
+                    alt={"alt" in item ? item.alt : item.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent" />
+                  <div className="absolute bottom-0 p-4">
+                    <h3 className="text-base font-semibold text-white">{item.title}</h3>
+                    {"description" in item ? (
+                      <p className="mt-1 line-clamp-2 text-xs font-light text-white/75">{item.description}</p>
+                    ) : null}
                   </div>
-                </GlassCard>
-              </motion.div>
+                </div>
+              </motion.article>
             ))}
           </motion.div>
         </Container>
       </section>
 
-      <section className="relative overflow-hidden border-t border-white/10 bg-[url('/images/hero-industrial.png')] bg-cover bg-center py-16 sm:py-20">
+      <section className="relative overflow-hidden border-t border-white/10 bg-[url('/images/hero-workshop.jpg')] bg-cover bg-center py-16 sm:py-20">
         <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(10,22,40,0.94)_0%,rgba(10,22,40,0.78)_100%)]" />
         <Container className="relative z-10">
           <SectionReveal>
             <div className="mx-auto flex max-w-4xl flex-col items-center justify-between gap-6 rounded-2xl border border-white/22 bg-white/10 px-6 py-8 text-center backdrop-blur-md sm:flex-row sm:text-left">
               <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-accent-500">Submit Project Data</p>
+                <p className="text-xs uppercase tracking-[0.2em] text-accent-500">Start Your Project</p>
                 <p className="mt-2 text-xl font-semibold text-white">
-                  Share verified project information for publication.
+                  Share your scope for a detailed quotation.
                 </p>
               </div>
               <PremiumButton href="/contact">Contact Our Team</PremiumButton>

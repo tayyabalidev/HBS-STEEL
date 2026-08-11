@@ -78,7 +78,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[92vh] flex-col overflow-hidden bg-[url('/images/hero-industrial.png')] bg-cover bg-center"
+      className="relative flex min-h-[92vh] flex-col overflow-hidden bg-[url('/images/hero-workshop.jpg')] bg-cover bg-center"
     >
       <div className="absolute inset-0 bg-[linear-gradient(115deg,rgba(10,22,40,0.96)_0%,rgba(10,22,40,0.82)_50%,rgba(10,22,40,0.9)_100%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_18%,rgba(255,107,53,0.18)_0%,transparent_42%)]" />
@@ -101,7 +101,7 @@ export function HeroSection() {
               variants={fadeUp}
               className="mt-4 text-[2.15rem] font-bold leading-[1.08] tracking-tight text-white sm:mt-5 sm:text-[3.1rem] lg:text-[3.5rem]"
             >
-              ENGINEERING STRENGTH.
+              {siteConfig.shortName.toUpperCase()}.
               <br />
               PRECISION IN STEEL.
             </motion.h1>
@@ -123,16 +123,16 @@ export function HeroSection() {
 
           <motion.div variants={fadeUp}>
             <GlassCard className="border-white/25 bg-white/10 p-4 sm:p-5">
-              <p className="text-xs uppercase tracking-[0.18em] text-accent-500">Delivery Model</p>
+              <p className="text-xs uppercase tracking-[0.18em] text-accent-500">Workshop Focus</p>
               <div className="mt-3.5 space-y-2.5 text-sm text-white/90">
                 <p className="rounded-lg border border-white/20 bg-white/5 px-3 py-2.5">
-                  Supply → Engineering → Fabrication
+                  Laser Cutting → Fabrication → Finishing
                 </p>
                 <p className="rounded-lg border border-white/20 bg-white/5 px-3 py-2.5">
-                  Installation → Construction → Handover
+                  Structural Steel → Architectural Metalwork
                 </p>
                 <p className="rounded-lg border border-white/20 bg-white/5 px-3 py-2.5">
-                  Industrial &amp; infrastructure projects across KSA and GCC
+                  Serving architects, contractors &amp; commercial clients across KSA
                 </p>
               </div>
             </GlassCard>
