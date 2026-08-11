@@ -1,0 +1,29 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#12263A"/>
+  <g opacity="0.28">
+    <path d="M0 120H1600" stroke="#D0D5DD"/>
+    <path d="M0 240H1600" stroke="#D0D5DD"/>
+    <path d="M0 360H1600" stroke="#D0D5DD"/>
+    <path d="M0 480H1600" stroke="#D0D5DD"/>
+    <path d="M0 600H1600" stroke="#D0D5DD"/>
+    <path d="M0 720H1600" stroke="#D0D5DD"/>
+    <path d="M120 0V900" stroke="#D0D5DD"/>
+    <path d="M320 0V900" stroke="#D0D5DD"/>
+    <path d="M520 0V900" stroke="#D0D5DD"/>
+    <path d="M720 0V900" stroke="#D0D5DD"/>
+    <path d="M920 0V900" stroke="#D0D5DD"/>
+    <path d="M1120 0V900" stroke="#D0D5DD"/>
+    <path d="M1320 0V900" stroke="#D0D5DD"/>
+    <path d="M1520 0V900" stroke="#D0D5DD"/>
+  </g>
+  <rect x="150" y="190" width="1300" height="520" rx="12" fill="#1B2430"/>
+  <path d="M150 710L390 520L610 620L910 430L1230 560L1450 350V710H150Z" fill="#0D1B2A"/>
+  <circle cx="1290" cy="230" r="76" fill="#EA6B1F" fill-opacity="0.9"/>
+  <rect x="220" y="260" width="420" height="16" rx="8" fill="#EA6B1F"/>
+  <rect x="220" y="300" width="290" height="10" rx="5" fill="#D0D5DD"/>
+  <rect x="220" y="325" width="340" height="10" rx="5" fill="#D0D5DD"/>
+  <rect x="220" y="350" width="260" height="10" rx="5" fill="#D0D5DD"/>
+  <text x="220" y="520" fill="#FFFFFF" font-size="34" font-family="Arial, Helvetica, sans-serif" letter-spacing="2">
+    INDUSTRIAL HERO PLACEHOLDER
+  </text>
+</svg>
